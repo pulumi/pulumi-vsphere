@@ -47,8 +47,7 @@ namespace Pulumi.VSphere
         /// {
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["storagePolicyIds"] = .Select(s =&gt; 
-        ///         {
+        ///         ["storagePolicyIds"] = .Select(s =&gt; {
         ///             return s.Policy;
         ///         }).ToList(),
         ///     };
@@ -94,8 +93,7 @@ namespace Pulumi.VSphere
         /// {
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["storagePolicyIds"] = .Select(s =&gt; 
-        ///         {
+        ///         ["storagePolicyIds"] = .Select(s =&gt; {
         ///             return s.Policy;
         ///         }).ToList(),
         ///     };
@@ -141,8 +139,7 @@ namespace Pulumi.VSphere
         /// {
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["storagePolicyIds"] = .Select(s =&gt; 
-        ///         {
+        ///         ["storagePolicyIds"] = .Select(s =&gt; {
         ///             return s.Policy;
         ///         }).ToList(),
         ///     };

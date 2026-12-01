@@ -87,8 +87,7 @@ namespace Pulumi.VSphere
     ///     {
     ///         Name = "pulumi-compute-cluster-test",
     ///         DatacenterId = datacenterGetDatacenter.Apply(getDatacenterResult =&gt; getDatacenterResult.Id),
-    ///         HostSystemIds = (host).Values.Select(host =&gt; 
-    ///         {
+    ///         HostSystemIds = (host).Values.Select(host =&gt; {
     ///             return host.Id;
     ///         }).ToList(),
     ///         DrsEnabled = true,
@@ -163,8 +162,7 @@ namespace Pulumi.VSphere
     ///         DatacenterId = datacenter.Id,
     ///         VsanEnabled = true,
     ///         VsanPerformanceEnabled = true,
-    ///         HostSystemIds = .Select(host =&gt; 
-    ///         {
+    ///         HostSystemIds = .Select(host =&gt; {
     ///             return host.Id;
     ///         }).ToList(),
     ///         DpmAutomationLevel = "automated",

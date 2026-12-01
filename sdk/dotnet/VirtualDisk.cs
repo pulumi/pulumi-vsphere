@@ -85,6 +85,7 @@ namespace Pulumi.VSphere
         /// [docs-vsphere-virtual-machine-scsi-type]: /docs/providers/vsphere/r/virtual_machine.html#scsi_type
         /// </summary>
         [Output("adapterType")]
+        [Obsolete(@"this attribute has no effect on controller types - please use ScsiType in vsphere.VirtualMachine instead")]
         public Output<string?> AdapterType { get; private set; } = null!;
 
         /// <summary>
@@ -200,6 +201,7 @@ namespace Pulumi.VSphere
         /// [docs-vsphere-virtual-machine-scsi-type]: /docs/providers/vsphere/r/virtual_machine.html#scsi_type
         /// </summary>
         [Input("adapterType")]
+        [Obsolete(@"this attribute has no effect on controller types - please use ScsiType in vsphere.VirtualMachine instead")]
         public Input<string>? AdapterType { get; set; }
 
         /// <summary>
@@ -277,6 +279,7 @@ namespace Pulumi.VSphere
         /// [docs-vsphere-virtual-machine-scsi-type]: /docs/providers/vsphere/r/virtual_machine.html#scsi_type
         /// </summary>
         [Input("adapterType")]
+        [Obsolete(@"this attribute has no effect on controller types - please use ScsiType in vsphere.VirtualMachine instead")]
         public Input<string>? AdapterType { get; set; }
 
         /// <summary>

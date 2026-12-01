@@ -110,8 +110,8 @@ namespace Pulumi.VSphere
     ///     {
     ///         Name = "vm-affinity-rule",
     ///         ComputeClusterId = cluster.Apply(getComputeClusterResult =&gt; getComputeClusterResult.Id),
-    ///         VirtualMachineIds = vm.Select((value, i) =&gt; new { Key = i.ToString(), Value = pair.Value }).Select(v =&gt; 
-    ///         {
+    ///         VirtualMachineIds = vm.Select((value, i) =&gt; new { Key = i.ToString(), Value = value }).Select(item =&gt; {
+    ///             var v = item.Value;
     ///             return v.Id;
     ///         }).ToList(),
     ///     });

@@ -12,7 +12,7 @@ The Vsphere provider is available as a package in all Pulumi languages:
 * JavaScript/TypeScript: [`@pulumi/vsphere`](https://www.npmjs.com/package/@pulumi/vsphere)
 * Python: [`pulumi-vsphere`](https://pypi.org/project/pulumi-vsphere/)
 * Go: [`github.com/pulumi/pulumi-vsphere/sdk/v4/go/vsphere`](https://github.com/pulumi/pulumi-vsphere)
-* .NET: [`Pulumi.Vsphere`](https://www.nuget.org/packages/Pulumi.Vsphere)
+* .NET: [`Pulumi.VSphere`](https://www.nuget.org/packages/Pulumi.VSphere)
 * Java: [`com.pulumi/vsphere`](https://central.sonatype.com/artifact/com.pulumi/vsphere)
 
 ## Overview
@@ -48,26 +48,16 @@ The datacenter, datastore, resource pool, and network are discovered using the
 [`vsphere.getResourcePool`](https://www.pulumi.com/registry/packages/vsphere/api-docs/getresourcepool/), and
 [`vsphere.getNetwork`](https://www.pulumi.com/registry/packages/vsphere/api-docs/getnetwork/) functions respectively.
 
-{{< chooser language "typescript,python,go,csharp,java,yaml,hcl" >}}
-{{% choosable language typescript %}}
-```yaml
-# Pulumi.yaml provider configuration file
-name: configuration-example
-runtime: nodejs
-config:
-    vsphere:allowUnverifiedSsl:
-        value: true
-    vsphere:apiTimeout:
-        value: 10
-    vsphere:password:
-        value: 'TODO: var.vsphere_password'
-    vsphere:user:
-        value: 'TODO: var.vsphere_user'
-    vsphere:vsphereServer:
-        value: 'TODO: var.vsphere_server'
-
+```bash
+pulumi config set vsphere:user <vsphere_user>
+pulumi config set vsphere:password <vsphere_password>
+pulumi config set vsphere:vsphereServer <vsphere_server>
+pulumi config set vsphere:allowUnverifiedSsl true
+pulumi config set vsphere:apiTimeout 10
 ```
 
+{{< chooser language "typescript,python,go,csharp,java,yaml,hcl" >}}
+{{% choosable language typescript %}}
 ```typescript
 import * as pulumi from "@pulumi/pulumi";
 import * as vsphere from "@pulumi/vsphere";
@@ -106,24 +96,6 @@ const vm = new vsphere.VirtualMachine("vm", {
 
 {{% /choosable %}}
 {{% choosable language python %}}
-```yaml
-# Pulumi.yaml provider configuration file
-name: configuration-example
-runtime: python
-config:
-    vsphere:allowUnverifiedSsl:
-        value: true
-    vsphere:apiTimeout:
-        value: 10
-    vsphere:password:
-        value: 'TODO: var.vsphere_password'
-    vsphere:user:
-        value: 'TODO: var.vsphere_user'
-    vsphere:vsphereServer:
-        value: 'TODO: var.vsphere_server'
-
-```
-
 ```python
 import pulumi
 import pulumi_vsphere as vsphere
@@ -153,24 +125,6 @@ vm = vsphere.VirtualMachine("vm",
 
 {{% /choosable %}}
 {{% choosable language csharp %}}
-```yaml
-# Pulumi.yaml provider configuration file
-name: configuration-example
-runtime: dotnet
-config:
-    vsphere:allowUnverifiedSsl:
-        value: true
-    vsphere:apiTimeout:
-        value: 10
-    vsphere:password:
-        value: 'TODO: var.vsphere_password'
-    vsphere:user:
-        value: 'TODO: var.vsphere_user'
-    vsphere:vsphereServer:
-        value: 'TODO: var.vsphere_server'
-
-```
-
 ```csharp
 using System.Collections.Generic;
 using System.Linq;
@@ -233,24 +187,6 @@ return await Deployment.RunAsync(() =>
 
 {{% /choosable %}}
 {{% choosable language go %}}
-```yaml
-# Pulumi.yaml provider configuration file
-name: configuration-example
-runtime: go
-config:
-    vsphere:allowUnverifiedSsl:
-        value: true
-    vsphere:apiTimeout:
-        value: 10
-    vsphere:password:
-        value: 'TODO: var.vsphere_password'
-    vsphere:user:
-        value: 'TODO: var.vsphere_user'
-    vsphere:vsphereServer:
-        value: 'TODO: var.vsphere_server'
-
-```
-
 ```go
 package main
 
@@ -318,24 +254,6 @@ func main() {
 {{% /choosable %}}
 {{% choosable language yaml %}}
 ```yaml
-# Pulumi.yaml provider configuration file
-name: configuration-example
-runtime: yaml
-config:
-    vsphere:allowUnverifiedSsl:
-        value: true
-    vsphere:apiTimeout:
-        value: 10
-    vsphere:password:
-        value: 'TODO: var.vsphere_password'
-    vsphere:user:
-        value: 'TODO: var.vsphere_user'
-    vsphere:vsphereServer:
-        value: 'TODO: var.vsphere_server'
-
-```
-
-```yaml
 resources:
   vm:
     type: vsphere:VirtualMachine
@@ -379,24 +297,6 @@ variables:
 
 {{% /choosable %}}
 {{% choosable language java %}}
-```yaml
-# Pulumi.yaml provider configuration file
-name: configuration-example
-runtime: java
-config:
-    vsphere:allowUnverifiedSsl:
-        value: true
-    vsphere:apiTimeout:
-        value: 10
-    vsphere:password:
-        value: 'TODO: var.vsphere_password'
-    vsphere:user:
-        value: 'TODO: var.vsphere_user'
-    vsphere:vsphereServer:
-        value: 'TODO: var.vsphere_server'
-
-```
-
 ```java
 package generated_program;
 
