@@ -49,6 +49,7 @@ namespace Pulumi.VSphere
         public Output<string?> User { get; private set; } = null!;
 
         [Output("vcenterServer")]
+        [Obsolete(@"This field has been renamed to vsphere_server.")]
         public Output<string?> VcenterServer { get; private set; } = null!;
 
         /// <summary>
@@ -152,6 +153,7 @@ namespace Pulumi.VSphere
         public Input<string>? User { get; set; }
 
         [Input("vcenterServer")]
+        [Obsolete(@"This field has been renamed to vsphere_server.")]
         public Input<string>? VcenterServer { get; set; }
 
         /// <summary>

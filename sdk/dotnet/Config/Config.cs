@@ -123,6 +123,7 @@ namespace Pulumi.VSphere
         }
 
         private static readonly __Value<string?> _vcenterServer = new __Value<string?>(() => __config.Get("vcenterServer"));
+        [Obsolete(@"This field has been renamed to vsphere_server.")]
         public static string? VcenterServer
         {
             get => _vcenterServer.Get();

@@ -64,7 +64,7 @@ import (
 // $ pulumi import vsphere:index/tagCategory:TagCategory category terraform-test-category
 // ```
 //
-// [ext-tags-general]: https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/8-0/vsphere-tags-and-attributes.html
+// [ext-tags-general]: https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/8-0/vcenter-and-host-management-8-0/vsphere-tags-and-attributes.html
 //
 // [docs-import]: https://developer.hashicorp.com/terraform/cli/import
 type TagCategory struct {

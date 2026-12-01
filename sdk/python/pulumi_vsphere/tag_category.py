@@ -210,7 +210,7 @@ class TagCategory(pulumi.CustomResource):
 
         For more information about tags, click [here][ext-tags-general].
 
-        [ext-tags-general]: https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/8-0/vsphere-tags-and-attributes.html
+        [ext-tags-general]: https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/8-0/vcenter-and-host-management-8-0/vsphere-tags-and-attributes.html
 
         ## Example Usage
 
@@ -273,7 +273,7 @@ class TagCategory(pulumi.CustomResource):
 
         For more information about tags, click [here][ext-tags-general].
 
-        [ext-tags-general]: https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/8-0/vsphere-tags-and-attributes.html
+        [ext-tags-general]: https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/8-0/vcenter-and-host-management-8-0/vsphere-tags-and-attributes.html
 
         ## Example Usage
 
