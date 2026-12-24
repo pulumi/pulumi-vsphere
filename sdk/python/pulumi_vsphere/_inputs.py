@@ -9667,32 +9667,32 @@ class VnicIpv6Args:
 
 
 class GetAlarmMetricExpressionArgsDict(TypedDict):
-    metric_counter_id: _builtins.int
+    metric_counter_id: pulumi.Input[_builtins.int]
     """
     ID of the metric.
     """
-    metric_instance: _builtins.str
-    object_type: _builtins.str
+    metric_instance: pulumi.Input[_builtins.str]
+    object_type: pulumi.Input[_builtins.str]
     """
     Type of object of the metric, ie: HostSystem.
     """
-    operator: _builtins.str
+    operator: pulumi.Input[_builtins.str]
     """
     Whether the metric is below or above the given threshold.
     """
-    red: _builtins.int
+    red: pulumi.Input[_builtins.int]
     """
     Critical threshold, for percentage, 9900 is 99%.
     """
-    red_interval: _builtins.int
+    red_interval: pulumi.Input[_builtins.int]
     """
     Amount of seconds the threshold must be crossed to trigger the critical alarm.
     """
-    yellow: _builtins.int
+    yellow: pulumi.Input[_builtins.int]
     """
     Warning threshold, for percentage, 9900 is 99%.
     """
-    yellow_interval: _builtins.int
+    yellow_interval: pulumi.Input[_builtins.int]
     """
     Amount of seconds the threshold must be crossed to trigger the warning alarm.
     """
@@ -9700,22 +9700,22 @@ class GetAlarmMetricExpressionArgsDict(TypedDict):
 @pulumi.input_type
 class GetAlarmMetricExpressionArgs:
     def __init__(__self__, *,
-                 metric_counter_id: _builtins.int,
-                 metric_instance: _builtins.str,
-                 object_type: _builtins.str,
-                 operator: _builtins.str,
-                 red: _builtins.int,
-                 red_interval: _builtins.int,
-                 yellow: _builtins.int,
-                 yellow_interval: _builtins.int):
+                 metric_counter_id: pulumi.Input[_builtins.int],
+                 metric_instance: pulumi.Input[_builtins.str],
+                 object_type: pulumi.Input[_builtins.str],
+                 operator: pulumi.Input[_builtins.str],
+                 red: pulumi.Input[_builtins.int],
+                 red_interval: pulumi.Input[_builtins.int],
+                 yellow: pulumi.Input[_builtins.int],
+                 yellow_interval: pulumi.Input[_builtins.int]):
         """
-        :param _builtins.int metric_counter_id: ID of the metric.
-        :param _builtins.str object_type: Type of object of the metric, ie: HostSystem.
-        :param _builtins.str operator: Whether the metric is below or above the given threshold.
-        :param _builtins.int red: Critical threshold, for percentage, 9900 is 99%.
-        :param _builtins.int red_interval: Amount of seconds the threshold must be crossed to trigger the critical alarm.
-        :param _builtins.int yellow: Warning threshold, for percentage, 9900 is 99%.
-        :param _builtins.int yellow_interval: Amount of seconds the threshold must be crossed to trigger the warning alarm.
+        :param pulumi.Input[_builtins.int] metric_counter_id: ID of the metric.
+        :param pulumi.Input[_builtins.str] object_type: Type of object of the metric, ie: HostSystem.
+        :param pulumi.Input[_builtins.str] operator: Whether the metric is below or above the given threshold.
+        :param pulumi.Input[_builtins.int] red: Critical threshold, for percentage, 9900 is 99%.
+        :param pulumi.Input[_builtins.int] red_interval: Amount of seconds the threshold must be crossed to trigger the critical alarm.
+        :param pulumi.Input[_builtins.int] yellow: Warning threshold, for percentage, 9900 is 99%.
+        :param pulumi.Input[_builtins.int] yellow_interval: Amount of seconds the threshold must be crossed to trigger the warning alarm.
         """
         pulumi.set(__self__, "metric_counter_id", metric_counter_id)
         pulumi.set(__self__, "metric_instance", metric_instance)
@@ -9728,108 +9728,108 @@ class GetAlarmMetricExpressionArgs:
 
     @_builtins.property
     @pulumi.getter(name="metricCounterId")
-    def metric_counter_id(self) -> _builtins.int:
+    def metric_counter_id(self) -> pulumi.Input[_builtins.int]:
         """
         ID of the metric.
         """
         return pulumi.get(self, "metric_counter_id")
 
     @metric_counter_id.setter
-    def metric_counter_id(self, value: _builtins.int):
+    def metric_counter_id(self, value: pulumi.Input[_builtins.int]):
         pulumi.set(self, "metric_counter_id", value)
 
     @_builtins.property
     @pulumi.getter(name="metricInstance")
-    def metric_instance(self) -> _builtins.str:
+    def metric_instance(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "metric_instance")
 
     @metric_instance.setter
-    def metric_instance(self, value: _builtins.str):
+    def metric_instance(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "metric_instance", value)
 
     @_builtins.property
     @pulumi.getter(name="objectType")
-    def object_type(self) -> _builtins.str:
+    def object_type(self) -> pulumi.Input[_builtins.str]:
         """
         Type of object of the metric, ie: HostSystem.
         """
         return pulumi.get(self, "object_type")
 
     @object_type.setter
-    def object_type(self, value: _builtins.str):
+    def object_type(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "object_type", value)
 
     @_builtins.property
     @pulumi.getter
-    def operator(self) -> _builtins.str:
+    def operator(self) -> pulumi.Input[_builtins.str]:
         """
         Whether the metric is below or above the given threshold.
         """
         return pulumi.get(self, "operator")
 
     @operator.setter
-    def operator(self, value: _builtins.str):
+    def operator(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "operator", value)
 
     @_builtins.property
     @pulumi.getter
-    def red(self) -> _builtins.int:
+    def red(self) -> pulumi.Input[_builtins.int]:
         """
         Critical threshold, for percentage, 9900 is 99%.
         """
         return pulumi.get(self, "red")
 
     @red.setter
-    def red(self, value: _builtins.int):
+    def red(self, value: pulumi.Input[_builtins.int]):
         pulumi.set(self, "red", value)
 
     @_builtins.property
     @pulumi.getter(name="redInterval")
-    def red_interval(self) -> _builtins.int:
+    def red_interval(self) -> pulumi.Input[_builtins.int]:
         """
         Amount of seconds the threshold must be crossed to trigger the critical alarm.
         """
         return pulumi.get(self, "red_interval")
 
     @red_interval.setter
-    def red_interval(self, value: _builtins.int):
+    def red_interval(self, value: pulumi.Input[_builtins.int]):
         pulumi.set(self, "red_interval", value)
 
     @_builtins.property
     @pulumi.getter
-    def yellow(self) -> _builtins.int:
+    def yellow(self) -> pulumi.Input[_builtins.int]:
         """
         Warning threshold, for percentage, 9900 is 99%.
         """
         return pulumi.get(self, "yellow")
 
     @yellow.setter
-    def yellow(self, value: _builtins.int):
+    def yellow(self, value: pulumi.Input[_builtins.int]):
         pulumi.set(self, "yellow", value)
 
     @_builtins.property
     @pulumi.getter(name="yellowInterval")
-    def yellow_interval(self) -> _builtins.int:
+    def yellow_interval(self) -> pulumi.Input[_builtins.int]:
         """
         Amount of seconds the threshold must be crossed to trigger the warning alarm.
         """
         return pulumi.get(self, "yellow_interval")
 
     @yellow_interval.setter
-    def yellow_interval(self, value: _builtins.int):
+    def yellow_interval(self, value: pulumi.Input[_builtins.int]):
         pulumi.set(self, "yellow_interval", value)
 
 
 class GetAlarmSnmpActionArgsDict(TypedDict):
-    final_state: _builtins.str
+    final_state: pulumi.Input[_builtins.str]
     """
     Triggers the action only for this final state.
     """
-    repeat: _builtins.bool
+    repeat: pulumi.Input[_builtins.bool]
     """
     Whether or not the action should be repeated.
     """
-    start_state: _builtins.str
+    start_state: pulumi.Input[_builtins.str]
     """
     Triggers the action only for this initial state.
     """
@@ -9837,13 +9837,13 @@ class GetAlarmSnmpActionArgsDict(TypedDict):
 @pulumi.input_type
 class GetAlarmSnmpActionArgs:
     def __init__(__self__, *,
-                 final_state: _builtins.str,
-                 repeat: _builtins.bool,
-                 start_state: _builtins.str):
+                 final_state: pulumi.Input[_builtins.str],
+                 repeat: pulumi.Input[_builtins.bool],
+                 start_state: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str final_state: Triggers the action only for this final state.
-        :param _builtins.bool repeat: Whether or not the action should be repeated.
-        :param _builtins.str start_state: Triggers the action only for this initial state.
+        :param pulumi.Input[_builtins.str] final_state: Triggers the action only for this final state.
+        :param pulumi.Input[_builtins.bool] repeat: Whether or not the action should be repeated.
+        :param pulumi.Input[_builtins.str] start_state: Triggers the action only for this initial state.
         """
         pulumi.set(__self__, "final_state", final_state)
         pulumi.set(__self__, "repeat", repeat)
@@ -9851,59 +9851,59 @@ class GetAlarmSnmpActionArgs:
 
     @_builtins.property
     @pulumi.getter(name="finalState")
-    def final_state(self) -> _builtins.str:
+    def final_state(self) -> pulumi.Input[_builtins.str]:
         """
         Triggers the action only for this final state.
         """
         return pulumi.get(self, "final_state")
 
     @final_state.setter
-    def final_state(self, value: _builtins.str):
+    def final_state(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "final_state", value)
 
     @_builtins.property
     @pulumi.getter
-    def repeat(self) -> _builtins.bool:
+    def repeat(self) -> pulumi.Input[_builtins.bool]:
         """
         Whether or not the action should be repeated.
         """
         return pulumi.get(self, "repeat")
 
     @repeat.setter
-    def repeat(self, value: _builtins.bool):
+    def repeat(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "repeat", value)
 
     @_builtins.property
     @pulumi.getter(name="startState")
-    def start_state(self) -> _builtins.str:
+    def start_state(self) -> pulumi.Input[_builtins.str]:
         """
         Triggers the action only for this initial state.
         """
         return pulumi.get(self, "start_state")
 
     @start_state.setter
-    def start_state(self, value: _builtins.str):
+    def start_state(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "start_state", value)
 
 
 class GetAlarmStateExpressionArgsDict(TypedDict):
-    object_type: _builtins.str
+    object_type: pulumi.Input[_builtins.str]
     """
     Type of object where the event applies on, ie: HostSystem.
     """
-    operator: _builtins.str
+    operator: pulumi.Input[_builtins.str]
     """
     Check if state is equal or unequal.
     """
-    red: _builtins.str
+    red: pulumi.Input[_builtins.str]
     """
     State value to trigger critical alarm.
     """
-    state_path: _builtins.str
+    state_path: pulumi.Input[_builtins.str]
     """
     State path: ie. runtime.connectionState.
     """
-    yellow: _builtins.str
+    yellow: pulumi.Input[_builtins.str]
     """
     State value to trigger warning alarm.
     """
@@ -9911,17 +9911,17 @@ class GetAlarmStateExpressionArgsDict(TypedDict):
 @pulumi.input_type
 class GetAlarmStateExpressionArgs:
     def __init__(__self__, *,
-                 object_type: _builtins.str,
-                 operator: _builtins.str,
-                 red: _builtins.str,
-                 state_path: _builtins.str,
-                 yellow: _builtins.str):
+                 object_type: pulumi.Input[_builtins.str],
+                 operator: pulumi.Input[_builtins.str],
+                 red: pulumi.Input[_builtins.str],
+                 state_path: pulumi.Input[_builtins.str],
+                 yellow: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str object_type: Type of object where the event applies on, ie: HostSystem.
-        :param _builtins.str operator: Check if state is equal or unequal.
-        :param _builtins.str red: State value to trigger critical alarm.
-        :param _builtins.str state_path: State path: ie. runtime.connectionState.
-        :param _builtins.str yellow: State value to trigger warning alarm.
+        :param pulumi.Input[_builtins.str] object_type: Type of object where the event applies on, ie: HostSystem.
+        :param pulumi.Input[_builtins.str] operator: Check if state is equal or unequal.
+        :param pulumi.Input[_builtins.str] red: State value to trigger critical alarm.
+        :param pulumi.Input[_builtins.str] state_path: State path: ie. runtime.connectionState.
+        :param pulumi.Input[_builtins.str] yellow: State value to trigger warning alarm.
         """
         pulumi.set(__self__, "object_type", object_type)
         pulumi.set(__self__, "operator", operator)
@@ -9931,67 +9931,67 @@ class GetAlarmStateExpressionArgs:
 
     @_builtins.property
     @pulumi.getter(name="objectType")
-    def object_type(self) -> _builtins.str:
+    def object_type(self) -> pulumi.Input[_builtins.str]:
         """
         Type of object where the event applies on, ie: HostSystem.
         """
         return pulumi.get(self, "object_type")
 
     @object_type.setter
-    def object_type(self, value: _builtins.str):
+    def object_type(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "object_type", value)
 
     @_builtins.property
     @pulumi.getter
-    def operator(self) -> _builtins.str:
+    def operator(self) -> pulumi.Input[_builtins.str]:
         """
         Check if state is equal or unequal.
         """
         return pulumi.get(self, "operator")
 
     @operator.setter
-    def operator(self, value: _builtins.str):
+    def operator(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "operator", value)
 
     @_builtins.property
     @pulumi.getter
-    def red(self) -> _builtins.str:
+    def red(self) -> pulumi.Input[_builtins.str]:
         """
         State value to trigger critical alarm.
         """
         return pulumi.get(self, "red")
 
     @red.setter
-    def red(self, value: _builtins.str):
+    def red(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "red", value)
 
     @_builtins.property
     @pulumi.getter(name="statePath")
-    def state_path(self) -> _builtins.str:
+    def state_path(self) -> pulumi.Input[_builtins.str]:
         """
         State path: ie. runtime.connectionState.
         """
         return pulumi.get(self, "state_path")
 
     @state_path.setter
-    def state_path(self, value: _builtins.str):
+    def state_path(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "state_path", value)
 
     @_builtins.property
     @pulumi.getter
-    def yellow(self) -> _builtins.str:
+    def yellow(self) -> pulumi.Input[_builtins.str]:
         """
         State value to trigger warning alarm.
         """
         return pulumi.get(self, "yellow")
 
     @yellow.setter
-    def yellow(self, value: _builtins.str):
+    def yellow(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "yellow", value)
 
 
 class GetNetworkFilterArgsDict(TypedDict):
-    network_type: NotRequired[_builtins.str]
+    network_type: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     This is required if you have multiple port groups with the same name. This will be one of `DistributedVirtualPortgroup` for distributed port groups, `Network` for standard (host-based) port groups, or `OpaqueNetwork` for networks managed externally, such as those managed by NSX.
     """
@@ -9999,28 +9999,28 @@ class GetNetworkFilterArgsDict(TypedDict):
 @pulumi.input_type
 class GetNetworkFilterArgs:
     def __init__(__self__, *,
-                 network_type: Optional[_builtins.str] = None):
+                 network_type: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.str network_type: This is required if you have multiple port groups with the same name. This will be one of `DistributedVirtualPortgroup` for distributed port groups, `Network` for standard (host-based) port groups, or `OpaqueNetwork` for networks managed externally, such as those managed by NSX.
+        :param pulumi.Input[_builtins.str] network_type: This is required if you have multiple port groups with the same name. This will be one of `DistributedVirtualPortgroup` for distributed port groups, `Network` for standard (host-based) port groups, or `OpaqueNetwork` for networks managed externally, such as those managed by NSX.
         """
         if network_type is not None:
             pulumi.set(__self__, "network_type", network_type)
 
     @_builtins.property
     @pulumi.getter(name="networkType")
-    def network_type(self) -> Optional[_builtins.str]:
+    def network_type(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         This is required if you have multiple port groups with the same name. This will be one of `DistributedVirtualPortgroup` for distributed port groups, `Network` for standard (host-based) port groups, or `OpaqueNetwork` for networks managed externally, such as those managed by NSX.
         """
         return pulumi.get(self, "network_type")
 
     @network_type.setter
-    def network_type(self, value: Optional[_builtins.str]):
+    def network_type(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "network_type", value)
 
 
 class GetVirtualMachineVappArgsDict(TypedDict):
-    properties: NotRequired[Mapping[str, _builtins.str]]
+    properties: NotRequired[pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]]
     """
     A map of customizable vApp properties and their values. Allows customization of VMs cloned from OVF templates which have customizable vApp properties.
     """
@@ -10028,23 +10028,23 @@ class GetVirtualMachineVappArgsDict(TypedDict):
 @pulumi.input_type
 class GetVirtualMachineVappArgs:
     def __init__(__self__, *,
-                 properties: Optional[Mapping[str, _builtins.str]] = None):
+                 properties: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]] = None):
         """
-        :param Mapping[str, _builtins.str] properties: A map of customizable vApp properties and their values. Allows customization of VMs cloned from OVF templates which have customizable vApp properties.
+        :param pulumi.Input[Mapping[str, pulumi.Input[_builtins.str]]] properties: A map of customizable vApp properties and their values. Allows customization of VMs cloned from OVF templates which have customizable vApp properties.
         """
         if properties is not None:
             pulumi.set(__self__, "properties", properties)
 
     @_builtins.property
     @pulumi.getter
-    def properties(self) -> Optional[Mapping[str, _builtins.str]]:
+    def properties(self) -> pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]:
         """
         A map of customizable vApp properties and their values. Allows customization of VMs cloned from OVF templates which have customizable vApp properties.
         """
         return pulumi.get(self, "properties")
 
     @properties.setter
-    def properties(self, value: Optional[Mapping[str, _builtins.str]]):
+    def properties(self, value: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "properties", value)
 
 

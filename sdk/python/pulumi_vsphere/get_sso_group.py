@@ -145,7 +145,7 @@ def get_sso_group(domain: Optional[_builtins.str] = None,
         member_groups=pulumi.get(__ret__, 'member_groups'),
         member_users=pulumi.get(__ret__, 'member_users'),
         name=pulumi.get(__ret__, 'name'))
-def get_sso_group_output(domain: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_sso_group_output(domain: pulumi.Input[Optional[_builtins.str]] = None,
                          name: pulumi.Input[Optional[_builtins.str]] = None,
                          opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetSsoGroupResult]:
     """

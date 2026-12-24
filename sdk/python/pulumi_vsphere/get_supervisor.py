@@ -216,9 +216,9 @@ def get_supervisor(cluster: Optional[_builtins.str] = None,
         storage_usage=pulumi.get(__ret__, 'storage_usage'),
         workload_networks=pulumi.get(__ret__, 'workload_networks'),
         zones=pulumi.get(__ret__, 'zones'))
-def get_supervisor_output(cluster: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                          id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                          name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_supervisor_output(cluster: pulumi.Input[Optional[_builtins.str]] = None,
+                          id: pulumi.Input[Optional[_builtins.str]] = None,
+                          name: pulumi.Input[Optional[_builtins.str]] = None,
                           opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetSupervisorResult]:
     """
     This data source can be used to read the properties of a vSphere Supervisor.
