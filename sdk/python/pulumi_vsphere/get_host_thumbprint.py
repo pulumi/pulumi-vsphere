@@ -119,8 +119,8 @@ def get_host_thumbprint(address: Optional[_builtins.str] = None,
         insecure=pulumi.get(__ret__, 'insecure'),
         port=pulumi.get(__ret__, 'port'))
 def get_host_thumbprint_output(address: pulumi.Input[Optional[_builtins.str]] = None,
-                               insecure: pulumi.Input[Optional[Optional[_builtins.bool]]] = None,
-                               port: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                               insecure: pulumi.Input[Optional[_builtins.bool]] = None,
+                               port: pulumi.Input[Optional[_builtins.str]] = None,
                                opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetHostThumbprintResult]:
     """
     The `vsphere_thumbprint` data source can be used to discover the host thumbprint

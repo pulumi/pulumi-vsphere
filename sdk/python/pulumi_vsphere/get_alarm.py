@@ -239,10 +239,10 @@ def get_alarm(entity_id: Optional[_builtins.str] = None,
         state_expressions=pulumi.get(__ret__, 'state_expressions'))
 def get_alarm_output(entity_id: pulumi.Input[Optional[_builtins.str]] = None,
                      entity_type: pulumi.Input[Optional[_builtins.str]] = None,
-                     metric_expressions: pulumi.Input[Optional[Optional[Sequence[Union['GetAlarmMetricExpressionArgs', 'GetAlarmMetricExpressionArgsDict', 'outputs.GetAlarmMetricExpressionResult']]]]] = None,
+                     metric_expressions: pulumi.Input[Optional[Sequence[pulumi.Input[Union['GetAlarmMetricExpressionArgs', 'GetAlarmMetricExpressionArgsDict', 'outputs.GetAlarmMetricExpressionResult']]]]] = None,
                      name: pulumi.Input[Optional[_builtins.str]] = None,
-                     snmp_actions: pulumi.Input[Optional[Optional[Sequence[Union['GetAlarmSnmpActionArgs', 'GetAlarmSnmpActionArgsDict', 'outputs.GetAlarmSnmpActionResult']]]]] = None,
-                     state_expressions: pulumi.Input[Optional[Optional[Sequence[Union['GetAlarmStateExpressionArgs', 'GetAlarmStateExpressionArgsDict', 'outputs.GetAlarmStateExpressionResult']]]]] = None,
+                     snmp_actions: pulumi.Input[Optional[Sequence[pulumi.Input[Union['GetAlarmSnmpActionArgs', 'GetAlarmSnmpActionArgsDict', 'outputs.GetAlarmSnmpActionResult']]]]] = None,
+                     state_expressions: pulumi.Input[Optional[Sequence[pulumi.Input[Union['GetAlarmStateExpressionArgs', 'GetAlarmStateExpressionArgsDict', 'outputs.GetAlarmStateExpressionResult']]]]] = None,
                      opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetAlarmResult]:
     """
     The `Alarm` data source can be used to retrieve the property of a given alarm.

@@ -158,7 +158,7 @@ def get_sso_user(domain: Optional[_builtins.str] = None,
         id=pulumi.get(__ret__, 'id'),
         last_name=pulumi.get(__ret__, 'last_name'),
         name=pulumi.get(__ret__, 'name'))
-def get_sso_user_output(domain: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_sso_user_output(domain: pulumi.Input[Optional[_builtins.str]] = None,
                         name: pulumi.Input[Optional[_builtins.str]] = None,
                         opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetSsoUserResult]:
     """

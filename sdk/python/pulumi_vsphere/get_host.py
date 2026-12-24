@@ -125,7 +125,7 @@ def get_host(datacenter_id: Optional[_builtins.str] = None,
         name=pulumi.get(__ret__, 'name'),
         resource_pool_id=pulumi.get(__ret__, 'resource_pool_id'))
 def get_host_output(datacenter_id: pulumi.Input[Optional[_builtins.str]] = None,
-                    name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                    name: pulumi.Input[Optional[_builtins.str]] = None,
                     opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetHostResult]:
     """
     The `Host` data source can be used to discover the ID of an ESXi host.

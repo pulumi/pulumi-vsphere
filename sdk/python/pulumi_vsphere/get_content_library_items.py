@@ -231,12 +231,12 @@ def get_content_library_items(library_id: Optional[_builtins.str] = None,
         sort_order=pulumi.get(__ret__, 'sort_order'),
         type=pulumi.get(__ret__, 'type'))
 def get_content_library_items_output(library_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                     limit: pulumi.Input[Optional[Optional[_builtins.int]]] = None,
-                                     name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                     name_regex: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                     sort_by: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                     sort_order: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                     type: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                     limit: pulumi.Input[Optional[_builtins.int]] = None,
+                                     name: pulumi.Input[Optional[_builtins.str]] = None,
+                                     name_regex: pulumi.Input[Optional[_builtins.str]] = None,
+                                     sort_by: pulumi.Input[Optional[_builtins.str]] = None,
+                                     sort_order: pulumi.Input[Optional[_builtins.str]] = None,
+                                     type: pulumi.Input[Optional[_builtins.str]] = None,
                                      opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetContentLibraryItemsResult]:
     """
     The `get_content_library_items` data source can be used to search for
